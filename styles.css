@@ -1,3 +1,11 @@
+
+    /* CSS BY Matthew Adcock */
+    /* IMPORTED FONTS */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+    /* CSS RESET */
+
 /* http://meyerweb.com/eric/tools/css/reset/
 v2.0 | 20110126
 License: none (public domain)
@@ -45,3 +53,94 @@ table {
     border-collapse: collapse;
     border-spacing: 0;
 }
+
+   /* ROOT VARIABLES */
+
+   :root    {
+    --midnight-blue: #1F2A44;
+    --olive-green: #76885B;
+    --champagne-gold: #E5C185;
+    --linen: #F8F4EC;
+    --dark-charcoal: #2B2B2B;
+    --soft-white: #FAF9F6;
+
+    --body-fonts: Playfair Display, sans-serif;
+
+    background-color: var(--soft-white);
+
+   }
+
+
+    /* GLOBAL STYLES (mobile first/small) */
+
+    main, header, footer{
+        width: 100%;
+        font-family: var(--body-fonts);
+    }
+
+    header  {
+        background-color: var(--midnight-blue);
+    }
+
+    h1  {
+        font-size: 4em;
+        font-weight: bold;
+        color: var(--soft-white);
+        text-align: center;
+    }
+
+    header img  {
+        width: 20%;
+        display: block;
+        margin: auto;
+    }
+
+    header p{
+        text-align: center;
+        color: var(--soft-white);
+        font-style: italic;
+        font-size: large;
+        padding: 1em;
+    }
+
+    nav {
+        background-color: var(--champagne-gold);
+        padding: 1em;
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        justify-items: center;
+    }
+
+    nav a   {
+        text-decoration: none;
+        color: var(--midnight-blue);
+        font-size: x-large;
+        font-weight: bolder;
+    }
+
+    #about-us   {
+        padding: 2em;
+        line-height: 1.5em;
+    }
+
+    h2  {
+        font-size: 2em;
+        padding: 0.5em 0;
+    }
+#about-us p{
+        border-bottom: 2px solid var(--champagne-gold);
+        padding-bottom: 2em;
+
+    }
+
+
+
+
+
+    /* MEDIA QUERY (medium) */
+
+
+    /* MEDIA QUERY (large) */
+
+
+    /* MEDIA QUERY (xl) */
