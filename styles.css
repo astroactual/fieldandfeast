@@ -73,8 +73,12 @@ table {
 
     /* GLOBAL STYLES (mobile first/small) */
 
+    body{
+        min-width: 320px;
+    }
+
     main, header, footer{
-        max-width: 480px;
+
         font-family: var(--body-fonts);
         font-size: 1.1em;
     }
@@ -92,7 +96,7 @@ table {
     }
 
     header img  {
-        width: 35%;
+        width: 200px;
         display: block;
         margin: auto;
     }
@@ -131,13 +135,14 @@ table {
         padding: 1em 0 0.25em 0;
     }
 
-    article{
+    #artisan, #dining, #basket{
         background-color: var(--olive-green);
         padding: 1em 1em 0 1em;
-        margin: 1em 0;
+        margin: 0;
         color: var(--soft-white);
         border-radius: 1em;
         box-shadow: 1px 2px 3px var(--dark-charcoal);
+        border-bottom: none;
 
     }
 
@@ -154,13 +159,21 @@ table {
     h3{
         font-size: 2em;
         padding-top: 1em;
-        padding-bottom: 0.25em;
+        line-height: 1.5em;
     }
 
-     article h3  {
+     #artisan h3, #dining h3, #basket h3  {
         font-size: 2em;
         font-weight: bold;
         padding: 0 0 0.25em 0;
+    }
+
+    #offerings h2{
+        padding-bottom: 1em;
+    }
+
+    #basket p{
+        padding-bottom: 0;
     }
 
     section {
@@ -173,7 +186,6 @@ table {
         display: flex;
         flex-direction: column;
         width: 100%;
-        margin: 1em 1em 0 0;
         box-shadow: 1px 3px 3px lightgray;
         border-radius: 0.5em;
         margin-bottom: 1em;
@@ -182,7 +194,7 @@ table {
     }
 
     img + p{
-        margin-top: 0.5em;
+        margin: 0.5em 0.5em 0 0.5em;
     }
 
     img {
@@ -243,11 +255,76 @@ table {
         padding-top: 0.25em;
     }
 
+    #offering-grid  {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 1em;
+        margin: 0 0 1em 0;
+        border-bottom: none;
+    }
+
+    #div-grid   {
+        margin: 0;
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 1em;
+        border-bottom: none;
+    }
+
+    #basket {
+        padding-bottom: 1em;
+    }
+
 
     /* MEDIA QUERY (medium) */
 
+    @media screen and (min-width: 600px)  {
+
+        #offering-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1em;
+        }
+
+        #basket   {
+            grid-column-start: 1;
+            grid-column-end: -1;
+        }
+
+        #div-grid   {
+            grid-template-columns: 1fr 1fr;
+            gap: 1em;
+            padding: 0;
+        }
+
+    }
+
 
     /* MEDIA QUERY (large) */
+    @media screen and (min-width: 900px)  {
+
+         #div-grid   {
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 1em;
+            padding: 0;
+        }
+
+    }
+
 
 
     /* MEDIA QUERY (xl) */
+
+        @media screen and (min-width: 1200px)  {
+
+       main{
+         max-width: 1200px;
+         margin: auto;
+       }
+
+        #div-grid   {
+            grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+            gap: 1em;
+            padding: 0;
+        }
+    }
