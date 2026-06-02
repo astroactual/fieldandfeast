@@ -1,12 +1,13 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <title>Field and Feast</title>
     <meta name="Field and Feast" content="by Matthew Adcock" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="viewport" content="width=1280px, initial-scale=1" />
     <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
   </head>
   <header>
     <img src="images/fieldandfeast-logo.png" alt="field and feast logo image" />
@@ -19,6 +20,7 @@
       <a href="#about-us">About Us</a>
       <a href="#offerings">Offerings</a>
       <a href="#gallery">Gallery</a>
+      <a href="#contact-us">Contact Us</a>
     </nav>
   </header>
 
@@ -159,6 +161,34 @@
       </section>
 
       <button>View Our Full Gallery</button>
+    </section>
+
+    <section id="contact-us">
+      <h2>Contact Us</h2>
+
+      <p>Please sign up for our newsletter down below!</p>
+      <form action="https://wp.zybooks.com/form-viewer.php" method="POST">
+        <label for="my-name">Full Name<span class="required">*</span></label>
+        <input type="text" name="my-name" id="my-name" required />
+        <label for="my-email">Email<span class="required">*</span></label>
+        <input type="email" name="my-email" id="my-email" required />
+        <label for="my-phone"
+          >Phone Number<span class="required">*</span></label
+        >
+        <input type="tel" name="my-phone" id="my-phone" required />
+        <fieldset>
+          <legend>
+            Preferred Method of Contact<span class="required">*</span>
+          </legend>
+          <input type="radio" name="pref-contact" id="email-pref" checked />
+          <label for="email-pref">Email</label>
+          <input type="radio" name="pref-contact" id="phone-pref" />
+          <label for="phone-pref">Phone</label>
+        </fieldset>
+        <label for="comments">Comments<span class="required">*</span></label>
+        <textarea name="comments" id="comments" required></textarea>
+        <input type="submit" name="submit" id="submit" value="Submit" />
+      </form>
     </section>
   </main>
   <footer>
