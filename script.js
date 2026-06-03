@@ -19,6 +19,22 @@ function contactPref() {
   }
 }
 
+//Light mode/dark mode toggle
+
+let themeButton = document.getElementById("theme-toggle");
+
+themeButton.addEventListener("click", function () {
+  let body = document.body;
+
+  if (body.classList.contains("dark")) {
+    body.classList.remove("dark");
+    body.classList.add("light");
+  } else if (body.classList.contains("light")) {
+    body.classList.remove("light");
+    body.classList.add("dark");
+  }
+});
+
 // swap contact pref
 document.getElementById("contact-pref").addEventListener("change", contactPref);
 

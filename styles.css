@@ -146,7 +146,6 @@ table {
 
   --body-fonts: Playfair Display, sans-serif;
 
-  background-color: var(--soft-white);
 }
 
 main {
@@ -155,9 +154,24 @@ main {
   margin: 0 auto;
 }
 
-body {
-  min-width: 1280px;
-  margin: 0 auto;
+body.light {
+  background-color: var(--linen);
+  color: var(--dark-charcoal);
+}
+body.dark {
+  background-color: var(--midnight-blue);
+  color: var(--soft-white);
+}
+#theme-toggle {
+  position: absolute;
+  border-radius: 1.5rem;
+  cursor: pointer;
+  width: auto;
+  top: 1em;
+  right: 1em;
+  background-color: var(--soft-white);
+  border: 3px  inset var(--olive-green);
+ 
 }
 
 main,

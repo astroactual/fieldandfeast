@@ -9,197 +9,228 @@
     <link rel="stylesheet" href="styles.css" />
     <script src="script.js" defer></script>
   </head>
-  <header>
-    <img src="images/fieldandfeast-logo.png" alt="field and feast logo image" />
-
-    <h1>Field & Feast</h1>
-
-    <p>Harvested with Care, Served with Elegance</p>
-
-    <nav>
-      <a href="#about-us">About Us</a>
-      <a href="#offerings">Offerings</a>
-      <a href="#gallery">Gallery</a>
-      <a href="#contact-us">Contact Us</a>
-    </nav>
-  </header>
-
-  <main>
-    <section id="about-us">
-      <h2>Welcome to Field & Feast</h2>
-
-      <p>
-        At Field & Feast, we believe that the finest meals begin at the source.
-        Rooted in tradition yet refined for the modern palate, our farm-to-table
-        philosophy celebrates the beauty of seasonality, sustainability, and
-        craftsmanship. From the sun-drenched fields where our produce is grown
-        to the artfully curated dishes we serve, every detail is designed to
-        bring you an experience of unparalleled quality and flavor.
-      </p>
-    </section>
-
-    <section id="offerings">
-      <h2>Our Offerings</h2>
-
-      <section id="offering-grid">
-        <section id="artisan">
-          <h3>Artisan Provisions</h3>
-          <p>
-            Hand-selected, seasonal ingredients sourced from our estate farm and
-            trusted local growers. Each item is chosen for its freshness,
-            flavor, and integrity.
-          </p>
-        </section>
-
-        <section id="dining">
-          <h3>Exclusive Dining Experiences</h3>
-          <p>
-            Join us for intimate chef-led tastings and farm-to-table feasts,
-            where carefully crafted menus highlight the best of the season.
-          </p>
-        </section>
-
-        <section id="basket">
-          <h3>The Field & Feast Monthly Basket</h3>
-          <p>
-            Experience a curated selection of premium seasonal ingredients
-            delivered to your doorstep each month.
-          </p>
-          <ul>
-            <li>
-              Hand-Harvested Produce: Fresh, organic fruits and vegetables.
-            </li>
-            <li>
-              Artisan-Crafted Goods: Specialty cheeses, house-made preserves,
-              and small-batch baked goods.
-            </li>
-            <li>
-              Exclusive Recipes & Pairings: Thoughtfully designed by our chefs
-              to inspire culinary creativity.
-            </li>
-          </ul>
-
-          <p>
-            Elevate your home dining with the finest farm-to-table offerings,
-            elegantly packaged and delivered with care.
-          </p>
-        </section>
-      </section>
-    </section>
-
-    <section id="gallery">
-      <h3>A Gallery of Field & Feast</h3>
-      <p>
-        Experience the elegance and artistry behind Field & Feast through our
-        curated collection of images. From lush fields and handcrafted
-        ingredients to beautifully plated farm-to-table creations, each photo
-        tells the story of our commitment to excellence.
-      </p>
-
-      <section id="div-grid">
-        <div>
-          <img
-            src="images/tomatoes-200w.jpg"
-            srcset="
-              images/tomatoes-300w.jpg 300w,
-              images/tomatoes-600w.jpg 600w
-            "
-            sizes="(min-width: 600px) 200px, (min-width: 900px) 600px, (min-width: 1200px) 300px, 200px"
-            alt="tomatoes image"
-          />
-          <p>Heirloom tomatoes at peak ripeness</p>
-        </div>
-
-        <div>
-          <img
-            src="images/olive-oil-200w.jpg"
-            srcset="
-              images/olive-oil-300w.jpg 300w,
-              images/olive-oil-600w.jpg 600w
-            "
-            sizes="(min-width: 600px) 200px, (min-width: 900px) 600px, (min-width: 1200px) 600px, 200px"
-            alt="olive oil image"
-          />
-          <p>Drizzling golden olive oil over fresh harvest.</p>
-        </div>
-
-        <div>
-          <img
-            src="images/table-setting-200w.jpg"
-            srcset="
-              images/table-setting-300w.jpg 300w,
-              images/table-setting-600w.jpg 600w
-            "
-            sizes="(min-width: 600px) 200px, (min-width: 900px) 600px, (min-width: 1200px) 600px, 200px"
-            alt="table setting image"
-          />
-          <p>Elegant tablescape under the evening sky.</p>
-        </div>
-
-        <div>
-          <img
-            src="images/chef-plating-200w.jpg"
-            srcset="
-              images/chef-plating-300w.jpg 300w,
-              images/chef-plating-600w.jpg 600w
-            "
-            sizes="(min-width: 600px) 200px, (min-width: 900px) 600px, (min-width: 1200px) 600px, 200px"
-            alt="chef plating image"
-          />
-          <p>Artful plating with seasonal ingredients</p>
-        </div>
-
-        <div>
-          <img
-            src="images/basket-200w.jpg"
-            srcset="images/basket-300w.jpg 300w, images/basket-600w.jpg 600w"
-            sizes="(min-width: 600px) 200px, (min-width: 900px) 600px, (min-width: 1200px) 600px, 200px"
-            alt="basket image"
-          />
-          <p>Our monthly basket, curated with care</p>
-        </div>
-      </section>
-
-      <button>View Our Full Gallery</button>
-    </section>
-
-    <section id="contact-us">
-      <h2>Contact Us</h2>
-
-      <p>Please sign up for our newsletter down below!</p>
-      <form id="form">
-        <label for="my-name">Full Name<span class="required">*</span></label>
-        <input type="text" name="my-name" id="my-name" required />
-        <label for="my-email" id="email-label"
-          >Email<span class="required">*</span></label
+  <body class="light">
+    <header>
+      <button
+        id="theme-toggle"
+        aria-label="switches between light and dark mode"
+      >
+        <svg
+          height="40px"
+          width="40px"
+          version="1.1"
+          id="Layer_1"
+          xmlns="http://www.w3.org/2000/svg"
+          xmlns:xlink="http://www.w3.org/1999/xlink"
+          viewBox="0 0 512 512"
+          xml:space="preserve"
         >
-        <input type="email" name="my-email" id="my-email" required />
-        <label for="my-phone" id="phone-label">Phone Number</label>
-        <input type="tel" name="my-phone" id="my-phone" />
-        <fieldset id="contact-pref">
-          <legend>
-            Preferred Method of Contact<span class="required">*</span>
-          </legend>
-          <input type="radio" name="pref-contact" id="email-pref" checked />
-          <label for="email-pref">Email</label>
-          <input type="radio" name="pref-contact" id="phone-pref" />
-          <label for="phone-pref">Phone</label>
-        </fieldset>
-        <label for="comments">Comments<span class="required">*</span></label>
-        <textarea name="comments" id="comments" required></textarea>
-        <input type="submit" name="submit" id="submit" value="Submit" />
-      </form>
-    </section>
-  </main>
-  <footer>
-    <section id="address">
-      <p>123 Estate Lane, Wine Country, CA</p>
-      <p>(555) 123-4567</p>
-      <a href="mailto:hello@fieldandfeast.com">hello@fieldandfeast.com</a>
-    </section>
-    <section id="socials">
-      <a href="https://www.instagram.com">Instagram</a>
-      <a href="https://www.facebook.com">Facebook</a>
-    </section>
-  </footer>
+          <g>
+            <g>
+              <path
+                d="M256,0C114.842,0,0,114.84,0,256s114.842,256,256,256s256-114.84,256-256S397.158,0,256,0z M322.225,451.558
+			c-20.797,7.062-43.071,10.894-66.225,10.894c-113.837,0-206.452-92.614-206.452-206.452S142.163,49.548,256,49.548
+			c23.154,0,45.429,3.832,66.226,10.894C266.612,107.439,231.226,177.657,231.226,256S266.612,404.561,322.225,451.558z"
+              />
+            </g>
+          </g>
+        </svg>
+      </button>
+      <img
+        src="images/fieldandfeast-logo.png"
+        alt="field and feast logo image"
+      />
+
+      <h1>Field & Feast</h1>
+
+      <p>Harvested with Care, Served with Elegance</p>
+
+      <nav>
+        <a href="#about-us">About Us</a>
+        <a href="#offerings">Offerings</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact-us">Contact Us</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="about-us">
+        <h2>Welcome to Field & Feast</h2>
+
+        <p>
+          At Field & Feast, we believe that the finest meals begin at the
+          source. Rooted in tradition yet refined for the modern palate, our
+          farm-to-table philosophy celebrates the beauty of seasonality,
+          sustainability, and craftsmanship. From the sun-drenched fields where
+          our produce is grown to the artfully curated dishes we serve, every
+          detail is designed to bring you an experience of unparalleled quality
+          and flavor.
+        </p>
+      </section>
+
+      <section id="offerings">
+        <h2>Our Offerings</h2>
+
+        <section id="offering-grid">
+          <section id="artisan">
+            <h3>Artisan Provisions</h3>
+            <p>
+              Hand-selected, seasonal ingredients sourced from our estate farm
+              and trusted local growers. Each item is chosen for its freshness,
+              flavor, and integrity.
+            </p>
+          </section>
+
+          <section id="dining">
+            <h3>Exclusive Dining Experiences</h3>
+            <p>
+              Join us for intimate chef-led tastings and farm-to-table feasts,
+              where carefully crafted menus highlight the best of the season.
+            </p>
+          </section>
+
+          <section id="basket">
+            <h3>The Field & Feast Monthly Basket</h3>
+            <p>
+              Experience a curated selection of premium seasonal ingredients
+              delivered to your doorstep each month.
+            </p>
+            <ul>
+              <li>
+                Hand-Harvested Produce: Fresh, organic fruits and vegetables.
+              </li>
+              <li>
+                Artisan-Crafted Goods: Specialty cheeses, house-made preserves,
+                and small-batch baked goods.
+              </li>
+              <li>
+                Exclusive Recipes & Pairings: Thoughtfully designed by our chefs
+                to inspire culinary creativity.
+              </li>
+            </ul>
+
+            <p>
+              Elevate your home dining with the finest farm-to-table offerings,
+              elegantly packaged and delivered with care.
+            </p>
+          </section>
+        </section>
+      </section>
+
+      <section id="gallery">
+        <h3>A Gallery of Field & Feast</h3>
+        <p>
+          Experience the elegance and artistry behind Field & Feast through our
+          curated collection of images. From lush fields and handcrafted
+          ingredients to beautifully plated farm-to-table creations, each photo
+          tells the story of our commitment to excellence.
+        </p>
+
+        <section id="div-grid">
+          <div>
+            <img
+              src="images/tomatoes-200w.jpg"
+              srcset="
+                images/tomatoes-300w.jpg 300w,
+                images/tomatoes-600w.jpg 600w
+              "
+              sizes="(min-width: 600px) 200px, (min-width: 900px) 600px, (min-width: 1200px) 300px, 200px"
+              alt="tomatoes image"
+            />
+            <p>Heirloom tomatoes at peak ripeness</p>
+          </div>
+
+          <div>
+            <img
+              src="images/olive-oil-200w.jpg"
+              srcset="
+                images/olive-oil-300w.jpg 300w,
+                images/olive-oil-600w.jpg 600w
+              "
+              sizes="(min-width: 600px) 200px, (min-width: 900px) 600px, (min-width: 1200px) 600px, 200px"
+              alt="olive oil image"
+            />
+            <p>Drizzling golden olive oil over fresh harvest.</p>
+          </div>
+
+          <div>
+            <img
+              src="images/table-setting-200w.jpg"
+              srcset="
+                images/table-setting-300w.jpg 300w,
+                images/table-setting-600w.jpg 600w
+              "
+              sizes="(min-width: 600px) 200px, (min-width: 900px) 600px, (min-width: 1200px) 600px, 200px"
+              alt="table setting image"
+            />
+            <p>Elegant tablescape under the evening sky.</p>
+          </div>
+
+          <div>
+            <img
+              src="images/chef-plating-200w.jpg"
+              srcset="
+                images/chef-plating-300w.jpg 300w,
+                images/chef-plating-600w.jpg 600w
+              "
+              sizes="(min-width: 600px) 200px, (min-width: 900px) 600px, (min-width: 1200px) 600px, 200px"
+              alt="chef plating image"
+            />
+            <p>Artful plating with seasonal ingredients</p>
+          </div>
+
+          <div>
+            <img
+              src="images/basket-200w.jpg"
+              srcset="images/basket-300w.jpg 300w, images/basket-600w.jpg 600w"
+              sizes="(min-width: 600px) 200px, (min-width: 900px) 600px, (min-width: 1200px) 600px, 200px"
+              alt="basket image"
+            />
+            <p>Our monthly basket, curated with care</p>
+          </div>
+        </section>
+
+        <button>View Our Full Gallery</button>
+      </section>
+
+      <section id="contact-us">
+        <h2>Contact Us</h2>
+
+        <p>Please sign up for our newsletter down below!</p>
+        <form id="form">
+          <label for="my-name">Full Name<span class="required">*</span></label>
+          <input type="text" name="my-name" id="my-name" required />
+          <label for="my-email" id="email-label"
+            >Email<span class="required">*</span></label
+          >
+          <input type="email" name="my-email" id="my-email" required />
+          <label for="my-phone" id="phone-label">Phone Number</label>
+          <input type="tel" name="my-phone" id="my-phone" />
+          <fieldset id="contact-pref">
+            <legend>
+              Preferred Method of Contact<span class="required">*</span>
+            </legend>
+            <input type="radio" name="pref-contact" id="email-pref" checked />
+            <label for="email-pref">Email</label>
+            <input type="radio" name="pref-contact" id="phone-pref" />
+            <label for="phone-pref">Phone</label>
+          </fieldset>
+          <label for="comments">Comments<span class="required">*</span></label>
+          <textarea name="comments" id="comments" required></textarea>
+          <input type="submit" name="submit" id="submit" value="Submit" />
+        </form>
+      </section>
+    </main>
+    <footer>
+      <section id="address">
+        <p>123 Estate Lane, Wine Country, CA</p>
+        <p>(555) 123-4567</p>
+        <a href="mailto:hello@fieldandfeast.com">hello@fieldandfeast.com</a>
+      </section>
+      <section id="socials">
+        <a href="https://www.instagram.com">Instagram</a>
+        <a href="https://www.facebook.com">Facebook</a>
+      </section>
+    </footer>
+  </body>
 </html>
